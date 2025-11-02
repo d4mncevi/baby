@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Our Memories — Love Quest Edition</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <!-- Intro / Quiz Screen -->
+    <section id="quiz-screen" class="card center">
+      <h1>Our Memories 💞</h1>
+      <p class="lead">To unlock our memories, complete the Love Quest ✨</p>
+
+      <div id="quiz-container">
+        <!-- Quiz questions will be injected here by script.js -->
+      </div>
+
+      <div class="quiz-controls">
+        <button id="start-quiz" class="btn">Start Quiz</button>
+        <button id="submit-quiz" class="btn hidden">Submit Answers</button>
+        <p id="quiz-feedback" class="feedback"></p>
+      </div>
+
+      <p class="small">You must answer all 5 questions correctly to unlock the treasure.</p>
+    </section>
+
+    <!-- Memory Player (hidden until unlocked) -->
+    <section id="player-screen" class="card hidden">
+      <div class="player-top">
+        <h2>Our Memories — Memory <span id="memory-index">1</span> / 6</h2>
+        <p id="memory-caption">Caption goes here</p>
+      </div>
+
+      <div class="photo-wrap">
+        <img id="memory-photo" src="photo1.jpg" alt="memory photo">
+      </div>
+
+      <div class="controls">
+        <button id="prev-btn" class="btn">⏮ Back</button>
+        <button id="play-voice" class="btn">▶ Play Voice</button>
+        <button id="pause-voice" class="btn hidden">⏸ Pause</button>
+        <button id="next-btn" class="btn">Next ⏭</button>
+      </div>
+
+      <div class="player-bottom">
+        <label>
+          <input type="checkbox" id="bg-mute"> Mute background music
+        </label>
+      </div>
+
+      <div id="final-message" class="final hidden">
+        <h3>I love you, Enzo</h3>
+        <p>Happy 7th Monthsary, my baby💜 — from Ally</p>
+      </div>
+    </section>
+
+    <!-- Background audio element (controls handled via JS) -->
+    <audio id="bg-audio" src="musika.mp3" loop></audio>
+
+    <!-- Floating hearts container -->
+    <div class="hearts" aria-hidden="true"></div>
+  </main>
+ <!-- Final Message Section -->
+<div id="final-message" class="hidden">
+  <h2>Happy 7th Monthsary, My Enzo💜</h2>
+  <p>
+    You are my favorite person, my peace, and my home.  
+    Thank you for loving me the way you do.  
+    I’ll love you always and in all ways.
+  </p>
+</div>
+
+<!-- Final Audio -->
+<audio id="final-music" src="sila.mp3" loop></audio>
+<audio id="final-voice" src="finalmessage.mp3"></audio>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
